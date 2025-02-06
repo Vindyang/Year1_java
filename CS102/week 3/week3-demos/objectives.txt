@@ -1,0 +1,78 @@
+ArrayList
+1. Understand that it is a collection of objects 
+   (i.e. similar to a Python List, or C array)
+
+Inheritance 1: First Demo of Inheritance
+1. Use the “extends” keyword in Java to indicate that a class is 
+   to be a child/sub class of another class
+2. Understand the terms child/sub and parent/super classes
+3. Understand that a child class will inherit all the attributes and 
+   methods (except constructors) from the parent class
+   (https://docs.oracle.com/javase/specs/jls/se23/html/jls-8.html#jls-8.4.8)
+
+Inheritance 2: UML Depiction of Inheritance
+1. Be able to read and draw UML class diagrams with the inheritance 
+   arrow to depict inheritance relationships between classes
+2. Be able to use “is a” to appropriately describe relationships 
+   between classes
+3. Understand that as you go up the inheritance tree, classes become 
+   more generic. As you go down, classes become more specialized.
+
+Inheritance 3: Single vs. Multiple Inheritance
+1. Understand the differences between single class inheritance and 
+   multiple class inheritance
+
+2. Know that Java only supports single class inheritance, and 
+   some other languages, such as C++ support multiple class 
+   inheritance
+
+3. Know that all Java classes (except java.lang.Object) have 
+   only 1 parent class.  If you do not use the extends keyword to 
+   explicitly indicate a parent class, Java will automatically 
+   insert “extends Object” for you in the class signature.
+
+4. Be aware that java.lang.Object has got several important methods 
+   such as clone(), equals() and toString() that will be inherited 
+   to all classes.
+
+Inheritance 4: Using the protected keyword
+1. Understand that there are 4 categories of accessibility for 
+   methods and attributes.
+   In Java: private, (default), protected and public
+
+2. Understand the implication when an attribute or method is declared as private, 
+   and that it can only be accessed from instances of the same class
+
+3. Understand the implication when an attribute or method is declared as protected,
+   and that it can be directly accessed from a child class as well as class within 
+   the same package
+
+4. Understand that the principle of encapsulation requires you to declare a 
+   method/attribute to be “as private as possible”.
+
+Inheritance 5: Method overriding
+1. Understand what is method overriding, and that it is different from method 
+   overloading
+
+2. When overriding a method in a child class, the name, 
+   input parameters and return type must be the same. 
+   The accessibility modifier can be the same or “more public”.
+
+Inheritance 6: Constructor chaining using the super keyword
+1. Know that constructors are not inherited from the parent class
+
+2. Know that if you do not write a constructor for a class, Java will provide a 
+   default constructor for that class
+
+3. Use the “this” keyword to invoke an overloaded constructor 
+   in the same class (horizontal constructor chaining)
+
+4. Use the “super” keyword to invoke a constructor in the parent class. 
+   (vertical constructor chaining)
+
+5. Understand that if a constructor does not have a super or 
+   this call as the first statement, Java will automatically insert
+   “super();” as the first statement in that constructor.
+
+6. Be able to trace the sequence of execution when the super or 
+   this keywords 6are used in constructor chaining.
