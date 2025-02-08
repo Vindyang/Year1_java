@@ -1,0 +1,1 @@
+javac -d classes -cp "src:ticketing.jar" src/ticketing/test/TicketUtilityTest.java

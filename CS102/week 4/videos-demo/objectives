@@ -1,0 +1,10 @@
+Java Packages
+1. Describe the purpose of classpath
+2. Use of separate directories for class and java files
+3. use -d switch to generate classes to a specific directory
+4. Understand how java/javac uses the classpath with the -cp switch 
+5. Describe the purpose of Java Packages
+6. Use Java Packages to logical group classes.
+7. Understand that Java Packages correspond to a physical folder 
+8. Representing Packages in UML (covered in class)
+

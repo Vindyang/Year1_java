@@ -1,0 +1,1 @@
+java -cp "classes:ticketing.jar" ticketing.test.TicketUtilityTest
