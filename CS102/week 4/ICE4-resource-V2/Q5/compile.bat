@@ -1,0 +1,1 @@
+javac -d out -cp "lib/*:." demo/Tester.java demo/util/Emailer.java

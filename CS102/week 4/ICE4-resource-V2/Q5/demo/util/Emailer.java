@@ -1,3 +1,4 @@
+package demo.util;
 
 import java.util.Properties;
 import javax.mail.*;    
@@ -10,8 +11,8 @@ public class Emailer {
 
 //        props.put("mail.smtp.host", "smtp.smu.edu.sg");
 
-        String username = "apple@gmail.com";     // put your gmail here
-        String password = "a111b222c333d444";    // put your app password here
+        String username = "Vindyanggiono59@gmail.com";     // put your gmail here
+        String password = "jwsb hlcn mmrf xcpm";    // put your app password here
 
         Properties properties = System.getProperties();
 		properties.put("mail.smtp.host", "smtp.gmail.com");

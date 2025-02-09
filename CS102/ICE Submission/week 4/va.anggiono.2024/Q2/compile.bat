@@ -1,0 +1,1 @@
+javac -d classFiles -cp lib/farming.jar sourceFiles/*.java

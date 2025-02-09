@@ -1,4 +1,10 @@
-
+import farming.type.Animal;
+import farming.type.Cat;
+import farming.type.Cow;
+import farming.type.Dog;
+/*check jar files using
+jar tf lib/farming.jar
+*/
 import java.util.ArrayList;
 
 public class AnimalFarm {
