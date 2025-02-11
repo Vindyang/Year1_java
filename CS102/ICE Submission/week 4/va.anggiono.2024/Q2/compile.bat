@@ -1,1 +1,1 @@
-javac -d classFiles -cp lib/farming.jar sourceFiles/*.java
+javac -d classFiles -cp "farming:lib/farming.jar" sourceFiles/farming/*.java sourceFiles/farming/app/*.java
