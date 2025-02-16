@@ -9,21 +9,23 @@ public class CircularCounter extends Counter {
 
     @Override
     public void increment() {
+        int value = getValue();
         // if value is less than limit then increment by 1
         if (value < limit) {
-            value ++;
+            setValue(value + 1);
         } else {
-            value = 0;
+            setValue(0);
         }
     }
 
     @Override
     public void decrement() {
+        int value = getValue();
         // if value is greater than 0 then decrement by 1
         if (value > 0) {
-            value --;
+            setValue(value - 1);
         } else {
-            value = limit;
+            setValue(limit);
         }
     }
 }

@@ -1,5 +1,5 @@
 public abstract class Counter {
-    protected int value;
+    private int value;
 
     protected Counter(int value) {
         this.value = value;
