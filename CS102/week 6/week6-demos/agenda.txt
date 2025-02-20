@@ -1,0 +1,47 @@
+1. (out of scope) Writing a Java generic type
+2. Comparator vs Comparable
+3. Ways to identify checked and unchecked exceptions.
+4. Some examples of unchecked exceptions & errors.
+5. File reading & writing. note the use of delimiters.
+
+
+----------------------------------------------------
+Exceptions 1: intro
+1. Get a brief overview of how a method can “inform” its caller that something 
+   wrong has occurred using exceptions rather than returning a value.
+
+Exceptions 2: try/catch Example
+1. Use the “try” and “catch” keywords to write try and catch blocks 
+   (catch blocks are aka exception handlers).
+2. Be able to trace the flow of statement execution when an exception occurs, 
+   or if no exception occurs in the try block.
+3. Be able to read API documentation on what exceptions a method may throw when called
+
+Exceptions 3: multiple catch blocks
+1. Be able to use the exception object in a catch block and call its methods 
+   such as getMessage() and printStackTrace().
+2. Know that exceptions are classes in Java. Be able to read API documentation 
+   about exception classes
+3. Be able to use multiple catch blocks associated with one try block to catch 
+   different types of exceptions. Only at most one of the catch blocks will 
+   run if an exception occurs.
+4. Understand that if you have multiple catch blocks, you must catch 
+   sub-exceptions first before super-exceptions.
+
+Exceptions 4: finally keyword
+1. Use the “finally” keyword to write an optional finally block.
+2. Be able to trace the flow of statement execution when an exception occurs, 
+   or if no exception occurs, including code in the finally block.
+3. Understand that the finally block is a good place to insert “cleanup” statements.
+
+Exceptions 6: Checked vs. unchecked exceptions
+1. Understand that an unchecked exception is basically a direct or indirect child 
+   class of java.lang.RuntimeException. All other exceptions that are direct/indirect 
+   child classes of java.lang.Exception are checked exceptions.
+2. Be able to determine if an exception class is checked or unchecked by studying 
+   the inheritance tree in the API documentation.
+3. Understand that a checked exception needs to be explicitly caught, or declared 
+   to be propagated back to the caller using the “throws” keyword in the method 
+   signature. Failure to do so will cause a compilation error 
+   “unreported exception must be caught or declared to be thrown”. 
+   Unchecked exceptions do not have this constraint.
