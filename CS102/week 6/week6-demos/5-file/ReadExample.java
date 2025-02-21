@@ -20,30 +20,30 @@ public class ReadExample {
         // } catch (FileNotFoundException e) {
         //     System.out.println("File not found");
         // }
-        // try (Scanner sc = new Scanner(new File("inv.txt"))) {
-        //     sc.useDelimiter(",|\r\n|\n");
-        //     while(sc.hasNext()) {
-        //         System.out.println("echo: " + sc.next()); //apple orange pear
-        //         System.out.println("echo: " + sc.next()); //2 3 10
-        //         System.out.println("echo: " + sc.next()); //0.5 0.7 0.6
-        //         System.out.println("=====");
-        //     }
-        // } catch (IOException e) { //file not found exception
-        //     System.out.println("File not found");
-        // }
         try (Scanner sc = new Scanner(new File("inv.txt"))) {
+            sc.useDelimiter(",|\r\n|\n");
             while(sc.hasNext()) {
-                String line = sc.nextLine();
-                // System.out.println("echo: " + line); //apple,2,0.5
-                String[] values = line.split(",");
-                System.out.println("echo: " + values[0]); //apple orange pear
-                System.out.println("echo: " + Integer.parseInt(values[1])); //2 3 10
-                System.out.println("echo: " + Double.parseDouble(values[2])); //0.5 0.7 0.6
+                System.out.println("echo: " + sc.next()); //apple orange pear
+                System.out.println("echo: " + sc.next()); //2 3 10
+                System.out.println("echo: " + sc.next()); //0.5 0.7 0.6
                 System.out.println("=====");
             }
         } catch (IOException e) { //file not found exception
             System.out.println("File not found");
         }
+        // try (Scanner sc = new Scanner(new File("inv.txt"))) {
+        //     while(sc.hasNext()) {
+        //         String line = sc.nextLine();
+        //         // System.out.println("echo: " + line); //apple,2,0.5
+        //         String[] values = line.split(",");
+        //         System.out.println("echo: " + values[0]); //apple orange pear
+        //         System.out.println("echo: " + Integer.parseInt(values[1])); //2 3 10
+        //         System.out.println("echo: " + Double.parseDouble(values[2])); //0.5 0.7 0.6
+        //         System.out.println("=====");
+        //     }
+        // } catch (IOException e) { //file not found exception
+        //     System.out.println("File not found");
+        // }
     }
     // public static void main(String[] args){
     //     Scanner sc = null;

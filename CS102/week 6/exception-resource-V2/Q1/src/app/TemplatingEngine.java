@@ -10,6 +10,7 @@ import java.io.BufferedWriter;
 import java.io.IOException;
 import java.io.OutputStreamWriter;
 import java.util.ArrayList;
+import businessobject.Product;
 
 /**
  * Created by yeowleong on 8/5/14.
