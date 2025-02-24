@@ -1,0 +1,10 @@
+Name,Height(foot),Weight(lbs),Powers,Weakness,Evolve to
+GSquirTort,31.66,149,WaterG,GrassG/ElectricG,GSprayTort
+GCharaider,32,418,FireG,WaterG/GroundG/RockG,GCharVadar
+GCharVadar,33.58,441,FireG,WaterG/GroundG/RockG,GCharDragon
+GCharDragon,35.58,4199,FireG/FlyingG,WaterG/GroundG/RockG
+GSprayTort,33.25,449,WaterG,GrassG/ElectricG,GBlastTort
+GBabasaurus,32.33,415,GrassG/PoisonG,FireG/IceG/FlyingG,GIvysaurus
+GIvysaurus,33.25,428,GrassG/PoisonG,FireG/IceG/FlyingG,GVenusaurs
+GVenusaurs,36.58,4220,GrassG/PoisonG,FireG/IceG/FlyingG
+GBlastTort,35.25,4188,WaterG,GrassG/ElectricG
