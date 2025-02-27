@@ -42,7 +42,24 @@ public class Q1 {
     public static int getSmallestPair(int number){
         // insert your code here.
 
-        return 0; // to make this code compile. Please modify accordingly!
+        //get the length of the number
+        String numStr = String.valueOf(number);
+        int length = numStr.length();
+
+        if (length < 2) {
+            return -1;
+        }
+
+        int smallestPair = Integer.parseInt(numStr.substring(0, 2));
+        
+        for (int i = 1; i < length - 1; i++) {
+            String pairStr = numStr.substring(i, i + 2);
+            int currentPair = Integer.parseInt(pairStr);
+            if (currentPair < smallestPair) {
+                smallestPair = currentPair;
+            }
+        }
+        return smallestPair; // to make this code compile. Please modify accordingly!
     }
 
 

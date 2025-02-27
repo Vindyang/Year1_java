@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/week 5/week5-demo/0-demo-packaging/0-demo-packaging.iml" filepath="$PROJECT_DIR$/week 5/week5-demo/0-demo-packaging/0-demo-packaging.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2022-23T1/2022-23T1.iml" filepath="$PROJECT_DIR$/labtest practice/2022-23T1/2022-23T1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2023-24T2/2324T1-LT1/2324T1-LT1.iml" filepath="$PROJECT_DIR$/labtest practice/2023-24T2/2324T1-LT1/2324T1-LT1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CS102.iml" filepath="$PROJECT_DIR$/CS102.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT2/CS102-LT2.iml" filepath="$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT2/CS102-LT2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/ICE4-resource-V2/ICE4-resource-V2.iml" filepath="$PROJECT_DIR$/week 4/ICE4-resource-V2/ICE4-resource-V2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q1/Q1.iml" filepath="$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q1/Q1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/week 6/va.anggiono.2024/Q1/Q10.iml" filepath="$PROJECT_DIR$/ICE Submission/week 6/va.anggiono.2024/Q1/Q10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 6/exception-resource-V2/Q1/Q11.iml" filepath="$PROJECT_DIR$/week 6/exception-resource-V2/Q1/Q11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2021-22T2/LT/solution/Q2/Q12.iml" filepath="$PROJECT_DIR$/labtest practice/2021-22T2/LT/solution/Q2/Q12.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q2/Q2.iml" filepath="$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q2/Q2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q3/Q3.iml" filepath="$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q3/Q3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q4/Q4.iml" filepath="$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q4/Q4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/ICE4-resource-V2/Q3/Q5.iml" filepath="$PROJECT_DIR$/week 4/ICE4-resource-V2/Q3/Q5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/ICE4-resource-V2/Q4/Q6.iml" filepath="$PROJECT_DIR$/week 4/ICE4-resource-V2/Q4/Q6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/ICE4-resource-V2/Q1/Q7.iml" filepath="$PROJECT_DIR$/week 4/ICE4-resource-V2/Q1/Q7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/ICE4-resource-V2/Q2/Q8.iml" filepath="$PROJECT_DIR$/week 4/ICE4-resource-V2/Q2/Q8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2021-22T2/LT/resource/Q2/Q9.iml" filepath="$PROJECT_DIR$/labtest practice/2021-22T2/LT/resource/Q2/Q9.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT2/RenameToEmailID/RenameToEmailID.iml" filepath="$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT2/RenameToEmailID/RenameToEmailID.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/Week 1/Week 1.iml" filepath="$PROJECT_DIR$/ICE Submission/Week 1/Week 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/Week 2/Week 2.iml" filepath="$PROJECT_DIR$/ICE Submission/Week 2/Week 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/videos-demo/demo1/demo1.iml" filepath="$PROJECT_DIR$/week 4/videos-demo/demo1/demo1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/week4-demos(G1-G2)/demo2/demo2.iml" filepath="$PROJECT_DIR$/week 4/week4-demos(G1-G2)/demo2/demo2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/week4-demos(G1-G2)/demo3/demo3.iml" filepath="$PROJECT_DIR$/week 4/week4-demos(G1-G2)/demo3/demo3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/week4-demos(G1-G2)/demo4/demo4.iml" filepath="$PROJECT_DIR$/week 4/week4-demos(G1-G2)/demo4/demo4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/week4-demos(G1-G2)/demo6/demo6.iml" filepath="$PROJECT_DIR$/week 4/week4-demos(G1-G2)/demo6/demo6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/videos-demo/demo6/demo7.iml" filepath="$PROJECT_DIR$/week 4/videos-demo/demo6/demo7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2023-24T2/exam/exam.iml" filepath="$PROJECT_DIR$/labtest practice/2023-24T2/exam/exam.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 6/exception-resource-V2/exception-resource-V2.iml" filepath="$PROJECT_DIR$/week 6/exception-resource-V2/exception-resource-V2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 5/inheritance2-resource/inheritance2-resource.iml" filepath="$PROJECT_DIR$/week 5/inheritance2-resource/inheritance2-resource.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2018-2019/resource/q3/q3.iml" filepath="$PROJECT_DIR$/labtest practice/2018-2019/resource/q3/q3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2018-2019/resource/resource.iml" filepath="$PROJECT_DIR$/labtest practice/2018-2019/resource/resource.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT1/resource/resource2.iml" filepath="$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT1/resource/resource2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2022-23T2/trial-LT/resource/resource3.iml" filepath="$PROJECT_DIR$/labtest practice/2022-23T2/trial-LT/resource/resource3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2021-22T2/LT/resource/resource4.iml" filepath="$PROJECT_DIR$/labtest practice/2021-22T2/LT/resource/resource4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2023-24T2/exam/resource/resource5.iml" filepath="$PROJECT_DIR$/labtest practice/2023-24T2/exam/resource/resource5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT1/solution/solution.iml" filepath="$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT1/solution/solution.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2023-24T2/LT-solution/solution/solution2.iml" filepath="$PROJECT_DIR$/labtest practice/2023-24T2/LT-solution/solution/solution2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2021-22T2/LT/solution/solution3.iml" filepath="$PROJECT_DIR$/labtest practice/2021-22T2/LT/solution/solution3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2022-23T2/trial-LT/solution/solution4.iml" filepath="$PROJECT_DIR$/labtest practice/2022-23T2/trial-LT/solution/solution4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2023-24T2/LT-solution/tester/tester.iml" filepath="$PROJECT_DIR$/labtest practice/2023-24T2/LT-solution/tester/tester.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2023-24T2/exam/tester/tester2.iml" filepath="$PROJECT_DIR$/labtest practice/2023-24T2/exam/tester/tester2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT1/tester/tester3.iml" filepath="$PROJECT_DIR$/labtest practice/2022-23T2/CS102-LT1/tester/tester3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/week 6/va.anggiono.2024/va.anggiono.2024.iml" filepath="$PROJECT_DIR$/ICE Submission/week 6/va.anggiono.2024/va.anggiono.2024.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/va.anggiono.2025.iml" filepath="$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/va.anggiono.2025.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/videos-demo/videos-demo.iml" filepath="$PROJECT_DIR$/week 4/videos-demo/videos-demo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 1/week 1.iml" filepath="$PROJECT_DIR$/week 1/week 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 2/week 2.iml" filepath="$PROJECT_DIR$/week 2/week 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ICE Submission/week 5/week 5.iml" filepath="$PROJECT_DIR$/ICE Submission/week 5/week 5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 7/week 7.iml" filepath="$PROJECT_DIR$/week 7/week 7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 4/week4-demos(G1-G2)/week4-demos(G1-G2).iml" filepath="$PROJECT_DIR$/week 4/week4-demos(G1-G2)/week4-demos(G1-G2).iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 5/week5-demo/week5-demo.iml" filepath="$PROJECT_DIR$/week 5/week5-demo/week5-demo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week 6/week6-demos/week6-demos.iml" filepath="$PROJECT_DIR$/week 6/week6-demos/week6-demos.iml" />
+    </modules>
+  </component>
+</project>

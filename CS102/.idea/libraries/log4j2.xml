@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="log4j2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/labtest practice/2018-2019/resource/q3/libraries/log4j2/log4j-core-2.11.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/labtest practice/2018-2019/resource/q3/libraries/log4j2/log4j-api-2.11.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

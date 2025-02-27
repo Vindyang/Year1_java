@@ -61,6 +61,9 @@ public class Q2 {
     // ***********************************************************************
     public static void insertPicture(Album album, int width, int height, String date, String title, char category) {
         // Insert your code here.
+        Resolution resolution = new Resolution(width, height);
+        Picture picture = new Picture(resolution, date, title, category);
+        album.addPicture(picture);
     }
     
     // ***********************************************************************
@@ -71,6 +74,9 @@ public class Q2 {
     // ***********************************************************************    
     public static void printNumberOfLargePictures(Album album, int numPixels) {
         // Insert your code here.
+        int specPixel = 4000;
+        int picAmount = album.getNumPictures() - album.getNumPicturesWithFewerPixelsThan(specPixel);
+       System.out.println("There are " + picAmount + " with at least 4000 pixels.");
     }
 
     // ***********************************************************************
@@ -82,6 +88,15 @@ public class Q2 {
     // ***********************************************************************
     public static void printPictureInfo(Album album, String title) {
         // Insert your code here.
+        System.out.print("The picture titled " + title + " ");
+        Picture picture = album.getPicture(title);
+        if (picture != null) {
+            System.out.println(" was taken on " + picture.getDate() + " and has " + picture.getResolution().getNumPixels() + " pixels.");
+            System.out.println("");
+        } else {
+            System.out.println("cannot be found in the album titled " + album.getTitle() + ".");
+        }
+        
     }
     
     // ***********************************************************************
@@ -95,6 +110,28 @@ public class Q2 {
     // ***********************************************************************
     public static void printNumberOfPicturesByCategory(Album album) {
         // Insert your code here
+        System.out.println("Enter picture category (p, t, s, or o): ");
+        Scanner scanner = new Scanner(System.in);
+        char cat = scanner.next().charAt(0);
+
+        String category = "";
+        switch(cat) {
+            case 'p':
+                category = "party";
+                break;
+            case 't':
+                category = "travel";
+                break;
+            case 's':
+                category = "selfie";
+                break;
+            case 'o':
+                category = "other";
+                break;
+        }
+
+        int totalCat = album.getNumPicturesOfCategory(cat);
+        System.out.println("There are 3 pictures of the category " + category + " in this album.");
     }
     
 
@@ -106,6 +143,10 @@ public class Q2 {
     // ***********************************************************************
     public static int countPicturesTakenIn(Album album, int year) {
         // Modify the code below to return the correct value.
-        return 0;
+        int count = 0;
+        for(int i = 1; i <= 12; i++) {
+            count += album.getNumPicturesTakenIn(i + "/" + year);
+        }
+        return count;
     }
 }

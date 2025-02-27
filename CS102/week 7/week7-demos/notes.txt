@@ -1,0 +1,45 @@
+1. Two ways to inform the caller of error
+   a) error code e.g. String.indexOf(int)
+   b) exception
+
+2. try-catch-finally (exception handlers)
+   try {
+       // stmt that has the possibility to generate error
+   } catch (<Exception> e) {
+       // Exception Handler
+   } fially {
+       // close resource
+   }
+
+3. Trace the flow of statement execution(error/no error situation)
+
+4. Use the exception object in a catch block 
+   * getMessage() 
+   * printStackTrace().
+
+5. exception handling:
+   * handle or declare rule
+     checked:   must be handled (via try-catch) or 
+                declared (in the method signature)
+     unchecked: optionally can be handled or declared
+   * multiple catch for different exceptions
+   * catch sub-exception first before super-exceptions.
+
+6. Custom Exception
+   * Unchecked -> extends Runtime
+   * checked   -> extends Exception
+   * nested exception
+
+-----
+Exceptions 5: exception propagation
+
+Be able to use the stack trace to pinpoint the source of a problem during debugging
+Understand how an uncaught exception will be propagated back to the caller, and in turn if it’s uncaught there, will be propagated back to its caller.
+Understand that if main propagates an exception back to the Java Virtual Machine, the JVM will terminate the program and print the stack trace.
+Exceptions 7: Writing your own exception classes
+
+Distinguish between the “throw” keyword and “throws” keyword and where they are used
+Use the “throws” keyword in a method signature to declare that a method might throw to the caller one or more types of exception.
+Use the “throw” and “new” keywords to create an exception object in a method, to be thrown back to the method caller.
+Be able to write a custom-written exception class by extending Exception or some other child class of Exception.
+Be able to write constructor(s) in your custom-written exception class. Know how to make your custom-written exception class a checked or unchecked exception by extending the correct class

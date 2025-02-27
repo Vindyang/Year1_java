@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="lib6">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q5/lib/smtp-1.5.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q5/lib/mailapi-1.5.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ICE Submission/week 4/va.anggiono.2024/Q5/lib/activation.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
