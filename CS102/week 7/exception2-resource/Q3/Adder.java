@@ -1,7 +1,11 @@
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class Adder {
     public static void main(String[] args) {
+        boolean isRunning = true;
+        while (isRunning) {
+        try {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter num 1> ");
@@ -14,6 +18,11 @@ public class Adder {
         int sum = num1 + num2;
 
         System.out.println();
+        isRunning = false;
         System.out.println("The answer is " + sum);
+    } catch (InputMismatchException e) {
+        System.out.println("Plese enter a number!");
     }
+        }
+    } 
 }
