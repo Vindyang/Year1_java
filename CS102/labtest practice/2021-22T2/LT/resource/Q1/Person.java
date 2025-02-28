@@ -27,6 +27,20 @@ public class Person implements Comparable<Person>{
    }
 
    public int compareTo(Person anotherPerson) {
-    
+    int shotType1 = shotType;
+    int shotType2 = anotherPerson.shotType;
+
+    if (shotType1 == 'S'){
+        shotType1 = 'F' + 1;
+    } else if (shotType1 == 'B'){
+        shotType1 = 'S' + 1;
+    }
+    if (shotType2 == 'S'){
+        shotType2 = 'F' + 1;
+    } else if (shotType2 == 'B'){
+        shotType2 = 'S' + 1;
+    }
+
+    return Integer.compare(shotType1, shotType2); 
    } 
 }
