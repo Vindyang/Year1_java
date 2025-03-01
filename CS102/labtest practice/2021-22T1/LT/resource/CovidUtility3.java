@@ -1,6 +1,33 @@
+import java.util.*;
 
 public class CovidUtility3 {
-
+        public static String[] getViolators(List<Employee> employeeList, List<Entry> entries) {
+                Map<String,int[]> allowed = new HashMap<>();
+                for (Employee e: employeeList) {
+                    if (e instanceof NonEssentialEmployee) {
+                        NonEssentialEmployee nonEssential = (NonEssentialEmployee)e;
+                        int[] allowedDays = nonEssential.getDaysOfWeek();
+                        if (allowedDays == null) {
+                            allowedDays = new int[0];
+                        }
+                        Arrays.sort(allowedDays);
+                        allowed.put(e.getEmployeeId(), allowedDays);
+                    } else {
+                        allowed.put(e.getEmployeeId(), new int[]{1,2,3,4,5,6,7});
+                    }
+        
+                }
+                Set<String> violators = new HashSet<>();
+                for (Entry entry:entries) {
+                    int dayOfWeek = entry.getStartDateTime().getDayOfWeek();
+                    int[] allowedDays = allowed.get(entry.getEmployeeId());
+        
+                    if (Arrays.binarySearch(allowedDays, dayOfWeek) < 0) {
+                        violators.add(entry.getEmployeeId());
+                    }
+                }
+                return violators.toArray(new String[violators.size()]);
+            }
         
     public static void main(String[] args) {
         {

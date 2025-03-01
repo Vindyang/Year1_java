@@ -1,6 +1,62 @@
+import java.util.*;
 
 public class CovidUtility4 {
+        private static long getContactTime(List<Entry> entries1, List<Entry> entries2) {
+                long total = 0;
+                for (Entry targetEntry : entries1) {
+                    for (Entry otherEntry : entries2) {
+                        if (targetEntry.overlap(otherEntry)) {
+                            SimpleDateTime targetStart = targetEntry.getStartDateTime();
+                            SimpleDateTime otherStart = otherEntry.getStartDateTime();
+                            SimpleDateTime start = targetStart.isAfter(otherStart) ? targetStart : otherStart;
+        
+                            SimpleDateTime targetEnd = targetEntry.getEndDateTime();
+                            SimpleDateTime otherEnd = otherEntry.getEndDateTime();
+                            SimpleDateTime end = targetEnd.isBefore(otherEnd) ? targetEnd : otherEnd;
+        
+                            total += start.until(end);
+                        }
+                    }
+                }
+                return total;
+            }
 
+            public static String[] getCloseContacts(String target, List<Entry> entries) {
+                Map<String, List<Entry>> timings = new HashMap<>();
+                HashSet<SimpleDate> targetDates = new HashSet<>();
+                HashSet<String> employees = new HashSet<>();
+        
+                for (Entry e : entries) {
+                    String eId = e.getEmployeeId();
+        
+                    if (!eId.equals(target)) {
+                        employees.add(eId);
+                    } else {
+                        targetDates.add(e.getStartDateTime().getDate());
+                    }
+        
+                    String key = eId + "|" + e.getStartDateTime().getDate();
+                    List<Entry> entryList = timings.computeIfAbsent(key, k -> new ArrayList<>());
+                    entryList.add(e);
+                }
+        
+                List<String> result = new ArrayList<>();
+                for (SimpleDate d : targetDates) {
+                    List<Entry> targetEntries = timings.get(target + "|" + d);
+                    for (String eId : employees) {
+                        List<Entry> otherEntries = timings.get(eId + "|" + d);
+                        long total = 0;
+                        if (otherEntries != null) {
+                            total = getContactTime(targetEntries, otherEntries);
+                        }
+        
+                        if (total >= 15) {
+                            result.add(eId);
+                        }
+                    }
+                }
+                return result.toArray(new String[result.size()]);
+            }
 
     public static void main(String[] args) {
         {

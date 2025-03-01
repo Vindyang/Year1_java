@@ -1,6 +1,27 @@
+import java.util.*;
 
 public class CovidUtility2 {
-
+        public static Map<String,Long> getTotalTimeInOffice(List<Entry> entries, SimpleDate date) {
+                if (entries == null) {
+                    return new TreeMap<>();
+                }
+        
+                Map<String,Long> result = new TreeMap<>();
+                for (Entry e : entries) {
+                    if (!e.getStartDateTime().getDate().equals(date)) {
+                        continue;
+                    }
+                    String id = e.getEmployeeId();
+                    Long duration = result.get(id);
+                    if (duration == null) {
+                        duration = 0L;
+                    }
+                    duration += e.getStartDateTime().until(e.getEndDateTime());
+        
+                    result.put(id, duration);
+                }
+                return result;
+            }
     public static void main(String[] args) {
         {
             List<Entry> entries = List.of(

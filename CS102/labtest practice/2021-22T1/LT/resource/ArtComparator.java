@@ -1,5 +1,31 @@
+import java.util.*;
 
-public class ArtComparator  {
+public class ArtComparator implements Comparator<ArtTest> {
+
+    private int getValidityInt(ArtTest art) {
+        if (!art.isValid()) {
+            return 1;
+        }
+        if (art.isNegative())  {
+            return -1;
+        }
+        return 0;
+    }
+    
+    @Override
+    public int compare(ArtTest o1, ArtTest o2) {
+        int compare = o1.getEmployeeId().compareTo(o2.getEmployeeId());
+        if (compare != 0) {
+            return compare;
+        }
+
+        compare = o1.getDate().compareTo(o2.getDate());
+        if (compare != 0) {
+            return compare;
+        }
+
+        return getValidityInt(o1) - getValidityInt(o2);
+    }
 
     public static void main(String[] args) {
         {

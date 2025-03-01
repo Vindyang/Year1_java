@@ -1,7 +1,37 @@
-
+import java.util.*;
 
 public class CovidUtility5 {
-
+        public static int getPeak(List<Entry> entries) {
+                List<Entry> enterTimings = new ArrayList<>(entries);
+                List<Entry> exitTimings = new ArrayList<>(entries);
+                enterTimings.sort(Comparator.comparing(Entry::getStartDateTime));
+                exitTimings.sort(Comparator.comparing(Entry::getEndDateTime));
+        
+                int enterIdx = 0;
+                int exitIdx = 0;
+                int count = 0;
+                int max = 0;
+                while (enterIdx < enterTimings.size() && exitIdx < exitTimings.size()) {
+                    SimpleDateTime enterDateTime = enterTimings.get(enterIdx).getStartDateTime();
+                    SimpleDateTime exitDateTime = exitTimings.get(exitIdx).getEndDateTime();
+        
+                    if (enterDateTime.isBefore(exitDateTime) ) {
+                        count++;
+                        enterIdx++;
+                    } else if (enterDateTime.isAfter(exitDateTime)) {
+                        count--;
+                        exitIdx++;
+                    } else {
+                        enterIdx++;
+                        exitIdx++;
+                    }
+        
+                    if (count > max) {
+                        max = count;
+                    }
+                }
+                return max;
+            }
 
 
     public static void main(String[] args) {

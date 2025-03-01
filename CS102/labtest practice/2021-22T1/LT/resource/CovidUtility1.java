@@ -2,7 +2,17 @@ import java.util.*;
 
 public class CovidUtility1 {
     public static SimpleDate[] getInOfficeDates(String target, List<Entry> entries) {
-        return null;
+       if (entries == null || entries.isEmpty()) {
+        throw new IllegalArgumentException("entries is null/empty");
+       }
+       Set<SimpleDate> result = new TreeSet<>();
+
+       for (Entry e : entries) {
+        if (e.getEmployeeId().equals(target)) {
+            result.add(e.getStartDateTime().getDate());
+        }
+       }
+       return result.toArray(new SimpleDate[0]);
     }
 
 

@@ -1,5 +1,58 @@
+import java.util.Objects;
 
 public class ArtTest {
+    private String employeeId;
+    private String result;
+    private SimpleDateTime date;
+
+    public ArtTest(String employeeID, String result, SimpleDateTime date) {
+        if (!result.equals("") && !result.equals("T") & !result.equals("C") && !result.equals("CT")) {
+            throw new InvalidTestException("Invalid Test");
+        }
+        this.employeeId = employeeID;
+        this.result = result;
+        this.date = date;
+    }
+
+    public String toString() {
+        String result =  employeeId + "(";
+        if (!isValid()) {
+            result += "Invalid";
+        } else if (isNegative()) {
+            result += "Negative";
+        } else {
+            result += "Positive";
+        }
+        result += ", " + date.toString() + ")";
+        return result;
+    }
+
+    public boolean isValid() {
+        return !result.equals("") && !result.equals("T");
+    }
+
+    public boolean isNegative() {
+        if (!isValid()) {
+            throw new InvalidTestException("Invalid Test");
+        }
+        return result.equals("C");
+    }
+    
+    public String getEmployeeId() {
+        return employeeId;
+    }
+
+    public boolean equals(Object obj) {
+        if (!(obj instanceof ArtTest)) {
+            return false;
+        }
+        ArtTest another = (ArtTest) obj;
+        return date.equals(another.date) && employeeId.equals(another.employeeId) && result.equals(another.result);
+    }
+
+    public int hashCode() {
+        return Objects.hash(date, employeeId, result);
+    }
 
     public static void main(String[] args) {
         {
