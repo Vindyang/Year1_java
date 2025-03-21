@@ -1,0 +1,18 @@
+                       | ArrayList       | LinkedList
+-----------------------+-----------------+-----------
+add                    | O(1) amortized  | O(1)
+add(0, element)        | O(n)            | O(1)
+add(middle, element)   | O(n)            | O(n)
+add(size - 1, element) | O(1)            | O(n)
+get                    | O(1)            | O(n)
+remove                 | O(n)            | O(n)
+contains               | O(n)            | O(n)
+
+           | HashMap   | TreeMap
+-----------+----------+----------
+get        | O(1)     | O(log(n))
+put        | O(1)     | O(log(n)) 
+contains   | O(1)     | O(log(n))
+remove     | O(1)     | O(log(n))
+
+
