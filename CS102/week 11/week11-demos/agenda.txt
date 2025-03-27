@@ -1,0 +1,65 @@
+Arrays 1: Primitive type arrays
+- Understand the syntax for declaring a variable of array type, and that 
+  it is considered an object reference variable that stores the address 
+  of an array object
+- Arrays are treated as objects in Java. Use the “new” keyword to create
+  an array object with a fixed number of slots/cells. You cannot change 
+  the number of slots once an array object is created.
+- Be able to create arrays for storing primitive values. 
+  Use the [] notation to retrieve or set the value at a particular slot.
+- Know that all slots will store the values 0, null or false depending 
+  on the type of the array.
+- Use the length attribute of an array to get the number of slots in an 
+  array.
+- Iterate through an array to access the values at each slot using a loop.
+- Be able to debug the ArrayIndexOutOfBoundsException runtime exception.
+- Be able to write methods that take in primitive arrays and process 
+  them in moderately complex ways
+- Use the short cut syntax to declare an array variable and create an 
+  array object using curly braces, and without using the “new” keyword.
+
+Arrays 2: Object reference type arrays
+- Be able to create arrays for storing non-primitive (object) types.
+- Be able to write methods that take in object arrays and process them 
+  in moderately complex ways.
+- Use the short cut syntax to create an object ref type array
+
+Arrays 3: passing an array of Strings to main
+- Understand what is (String[] args) in the main method’s signature.
+- Be able to use this String array in any way.
+- Be able to pass a series of values to the main method as a String 
+  array when running the program from command line.
+
+Arrays 4: Comparing arrays with ArrayLists
+- The assumption here is that the audience is  already familiar 
+  with java.util.ArrayList. This  clip compares arrays with ArrayLists.
+
+Arrays 5: 2D arrays
+- Know what is a 2D array and the related syntax for declaring a variable 
+  for a 2D array, and for creating a new 2D array object
+- Use the [][] notation to retrieve or set the value at a particular slot 
+  in a 2D array
+- Be able to visualize a 2D array either as a table, or an array of arrays.
+- Know that the length attribute of a 2D array shows the number of rows,
+  not the total number of slots. The length attribute of each row will give 
+  the number of columns for that row.
+- Be familiar with how to create an use a jagged array  
+
+Arrays 6: 2D array examples
+- Be able to use 2D arrays to perform moderately complex stuff.
+- Use the short cut syntax to create a 2D array without using the “new” keyword.
+- Extend the idea of working with a 2D array to a 3D array
+
+Modifiers: final, abstract and static
+1. Know that Java has the following accessibility modifiers: 
+   public, protected, private
+2. Know that Java has the following special modifiers: final, abstract, static
+3. Understand the implications when the final modifier is applied to methods, 
+   variables and classes
+4. Understand the implications when the abstract modifier is applied to 
+   methods and classes (more details about abstract classes/methods will 
+   be covered in “inheritance”)
+5. Understand the implications when the static modifier is applied to 
+   methods and attributes
+5. Debug the compilation error “non-static variable cannot be referenced 
+   from a static context”
