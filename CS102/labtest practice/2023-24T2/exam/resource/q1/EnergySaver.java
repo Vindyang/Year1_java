@@ -31,6 +31,23 @@ public class EnergySaver {
     * Check the occupancy of the room to manage the electrical devices.
     */
    public void run() {
-      // TODO
+      boolean checkOccupied = room.isOccupied();
+
+      if (checkOccupied) {
+         boolean roomWasOccupied = wasOccupied();
+         if (!roomWasOccupied) {
+            for (Device d : room.getDevices()) {
+               if (d.isAutoOn()) {
+                  d.turnOn();
+               }
+            }
+         }
+         setWasOccupied(true);
+      } else {
+         for (Device d : room.getDevices()) {
+            d.turnOff();
+         }
+         setWasOccupied(false);
+      } 
    }
 }

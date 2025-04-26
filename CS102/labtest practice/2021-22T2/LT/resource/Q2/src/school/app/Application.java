@@ -1,14 +1,13 @@
-package school.app;
 /*
  *
  * Name:
  */
-
- import java.util.*;
- import school.entity.*;
- import org.apache.commons.collections4.*;
- import org.apache.commons.collections4.map.*;
- import school.app.exception.*;
+package school.app;
+import java.util.*;
+import school.entity.*;
+import org.apache.commons.collections4.*;
+import org.apache.commons.collections4.map.*;
+import school.app.exception.*;
 
 public class Application {
     public static void main(String[] args) {

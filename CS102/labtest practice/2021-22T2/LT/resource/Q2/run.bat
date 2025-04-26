@@ -1,1 +1,1 @@
-java -cp "out:external/apache/*:given" school.app.Application
+java -cp out:external/apache/*:given school.app.Application

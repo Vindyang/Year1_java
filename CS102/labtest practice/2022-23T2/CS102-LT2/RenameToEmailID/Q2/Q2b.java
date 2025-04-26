@@ -7,7 +7,15 @@ import java.util.*;
 
 public class Q2b {
     public static List<Product> getProductsOfCategory(List<Product> products, String category) {
-       return null;
+        List<Product> result = new ArrayList<>();
+
+        for (Product p : products) {
+            if (p.getCategory().equals(category)) {
+                result.add(p);
+            }
+        }
+        result.sort(new ProductComparator());
+        return result;
     }
 
     public static void main(String[] args) {

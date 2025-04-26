@@ -6,7 +6,13 @@
 // Q4b
 import java.lang.reflect.*;
 
-public class AppException {
+public class AppException extends RuntimeException {
+    public AppException (String message) {
+        super(message);
+    }
+    public AppException (String message, Throwable e) {
+        super(message, e);
+    }
 
 
     // Below is the test code to check if you have implemented AppException correctly

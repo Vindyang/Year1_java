@@ -5,7 +5,14 @@
 
 public class Q1a {
     public static String stutter(String s, int n) {
-        return null;
+        StringBuilder result = new StringBuilder();
+        for (int i = 0; i < s.length(); i++) {
+            char character =  s.charAt(i);
+            for (int j = 0; j < n; j++) {
+                result.append(character);
+            }
+        }
+        return result.toString();
     }
 
     public static void main(String[] args) {

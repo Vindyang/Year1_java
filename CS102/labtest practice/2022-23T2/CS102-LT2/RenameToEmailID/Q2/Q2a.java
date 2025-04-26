@@ -7,7 +7,16 @@ import java.util.*;
 public class Q2a {
 
     public static Shop getCheapestShop(List<Product> products, String name) {
-       return null;
+        Shop cheapestShop = null;
+        Product cheapestProduct = null;
+
+        for (Product p : products) {
+            if (p.getName().equals(name) && (cheapestShop == null || p.getPriceInCents() < cheapestProduct.getPriceInCents())) {
+                cheapestProduct = p;
+                cheapestShop = p.getShop();
+            }
+        } 
+       return cheapestShop;
     }
 
     public static void main(String[] args) {

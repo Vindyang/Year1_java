@@ -7,7 +7,24 @@ import java.util.*;
 
 public class Q1b {
     public static double percent(long[] numbers, boolean isOdd) {
-        return 0;
+        if (numbers == null || numbers.length == 0 ) {
+            return 0;
+        }
+
+        int evenNum = 0;
+        for (long num : numbers) {
+            if (num % 2 == 0) {
+                evenNum++;
+            }
+        }
+
+        double percentEven = 100.0 * evenNum / numbers.length;
+
+        if (isOdd) {
+           return 100 - percentEven;
+        }
+
+        return percentEven;
     }
 
     public static void main(String[] args) {
