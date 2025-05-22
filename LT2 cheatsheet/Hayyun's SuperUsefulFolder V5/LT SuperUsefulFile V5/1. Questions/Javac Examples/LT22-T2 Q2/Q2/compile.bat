@@ -1,0 +1,1 @@
+javac -d out -cp "given;external/apache/*;src" src/school/app/Application.java

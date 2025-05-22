@@ -1,0 +1,1 @@
+javac -d out -cp "src:lib/apache/*:lib/the_genie_special_1/*:lib/the_genie_special_3/*:lib/the_genie_special_4/*:special/precompiled:special/uncompiled" src/genie/Application.java

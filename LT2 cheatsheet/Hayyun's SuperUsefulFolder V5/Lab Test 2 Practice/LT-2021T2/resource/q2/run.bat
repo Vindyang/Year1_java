@@ -1,0 +1,1 @@
+java -cp "config;output;src;references/log4j2/*;references/entity/*;references" q2.VendingMachineTest

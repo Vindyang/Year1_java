@@ -10,34 +10,42 @@ import java.util.List;
 public class Q3c {
 
     public static Team[] removeInvalidTeams(Iterable<Team> teams, double minGPA, int maxAllowed) {
-        //store the invalid teams
-        List<Team> invalidTeams = new ArrayList<>();
-        //iterate through each of the teams
-        Iterator<Team> iter = teams.iterator();
+        List<Team> result = new ArrayList<>();
+        Iterator<Team> iterator = teams.iterator();
 
-        while(iter.hasNext()) {
-            Team team = iter.next();
-            //if the invalid method return true it will add to the invalid team list
-            //it will remove it from the original team list
-            if (isInvalid(team, minGPA, maxAllowed)) {
-                invalidTeams.add(team);
-                iter.remove();
+        int index = 0;
+        for (Team team : teams) {
+            //get the members inside the team
+            Student[] getTeamMem = team.getMembers();
+            //if member gpa is more than or less than increment index
+            for (int i = 0; i < getTeamMem.length; i++) {
+                double getMemberGPA = getTeamMem[i].getGPA();
+                if (getMemberGPA >= minGPA) {
+                    index++;
+                }
+                
+            }
+            //if there are more student than the allowed add to the result list
+            if (index > maxAllowed) {
+                result.add(team);
+            }
+            //reset counter for next team
+            index = 0;
+        }
+
+        while(iterator.hasNext()) {
+            Team teamRemoval = iterator.next();
+            for (Team t : result){
+                //if original team is equals to invalid list
+                //the iterator will remove the invalid list only returning the valid
+                if (teamRemoval == t){
+                    iterator.remove();
+                }
             }
         }
-        return invalidTeams.toArray(new Team[invalidTeams.size()]);
-    }
 
-    private static boolean isInvalid(Team team, double minGPA, int maxAllowed) {
-        int count = 0;
-        //loop through all of the student inside team
-        for(var student : team.getMembers()) {
-            //if gpa higher or equals than maxallowed it will add to count
-            if (student.getGPA() >= minGPA) 
-                count++;
-            
-        }
-        //if the number of count is more than what was allowed it will return true (invalid) 
-        return count > maxAllowed;
+        Team[] resultArray = result.toArray(new Team[result.size()]);
+        return resultArray;
     }
 }
  

@@ -1,0 +1,4 @@
+Name,Height(foot),Weight(lbs),Powers,Weakness,Evolve to
+GPeekAhChoo,21.33,313,ElectricG,GroundG
+GSenorita,22.92,314,GrassG,FireG/IceG/PoisonG
+GUnix,228.83,3463,RockG/GroundG,WaterG/GrassG

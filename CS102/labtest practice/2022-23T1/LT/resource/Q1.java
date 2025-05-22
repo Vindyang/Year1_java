@@ -12,13 +12,28 @@ public class Q1 {
             return new long[0];
         }
 
-        for (int i = 0; i < nums.length - 1; i++) {
-            long firstElement = nums[i];
-            long secondElement = nums[i + 1];
-            String pairStr = firstElement + "" + secondElement;
-            System.out.println(pairStr);
+        //creata new arraylist to store the matching number
+        List<Long> matches = new ArrayList<>();
+
+        //get the value of target by typecasting to string
+        String targetStr = String.valueOf(target);
+
+        //check if the input contains the target
+        for (long num : nums) {
+            if (String.valueOf(num).contains(targetStr)) {
+                //add the matching target to the arraylist
+                matches.add(num);
+            }
         }
-        return null;
+
+        //create a new long[] based on the size of the arraylist
+        long[] result = new long[matches.size()];
+
+        //get the key from the arraylist and set the result as the key
+        for (int i = 0; i < matches.size(); i++) {
+            result[i] = matches.get(i);
+        }
+        return result;
     }
 
     public static void main(String[] args) {

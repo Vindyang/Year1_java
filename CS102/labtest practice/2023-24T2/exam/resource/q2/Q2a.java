@@ -7,58 +7,56 @@ import java.util.*;
 
 public class Q2a {
    public static Map<Integer, Set<Character>> getCharFreq(String input) {
-      Map<Integer, Set<Character>> result = new HashMap<>();
-
       if (input == null) {
          throw new IllegalArgumentException("String cannot be null");
-      };
-     
+      }
+
+      Map<Integer, Set<Character>> result = new HashMap<>();
+
       if (input.isEmpty()) {
          return result;
       }
 
+      if (input.length() == 1) {
+         return result;
+      }
+
+      //split string by character
+      char[] arr = new char[input.length()];
+
       for (int i = 0; i < input.length(); i++) {
-         char currentChar = input.charAt(i);
+         arr[i] = input.charAt(i);
+      }
 
-         boolean alreadyAdded = false;
-         for (Integer key : result.keySet()) {
-            Set<Character> charSet = result.get(key);
-            for (Character c : charSet) {
-               if (c == currentChar) {
-                  alreadyAdded = true; 
-                  break;
-               }
-            }
-            if (alreadyAdded) break;
-         }
-         if (alreadyAdded) {
-            continue;
-         }
+      Arrays.sort(arr);
 
-         int count = 0;
-         for (int j = 0; j < input.length(); j++) {
-            if (input.charAt(j) == currentChar) {
-               count++;
-            }
+      //initialize count
+      int count = 1;
+      //store current character
+      char cur = arr[0];
+      for (int i = 0; i < arr.length; i++) {
+         if (cur == arr[i]) {
+            count++;
+         } else {
+            addToMap(result, count, cur);
+
+            count = 1;
+            cur = arr[i];
          }
 
-         boolean found = false;
-            for (Integer freq : result.keySet()) {
-                if (freq == count) {
-                    result.get(freq).add(currentChar);
-                    found = true;
-                    break;
-                }
-            }
+      }
+      addToMap(result, count, cur);
+      return result;
+   }
 
-            // If not found, create a new set for that frequency
-            if (!found) {
-                Set<Character> newSet = new HashSet<>();
-                newSet.add(currentChar);
-                result.put(count, newSet);
-            }
-        }
+   private static void addToMap(Map<Integer, Set<Character>> result, int count, char c) {
+      Set<Character> charSet = result.get(count);
 
-        return result;
+      if (charSet == null) {
+         charSet = new HashSet<>();
+      }
+
+      charSet.add(c);
+      result.put(count, charSet);
    }
 }

@@ -1,0 +1,1 @@
+java -cp "out;given;external/apache/*;src" school.app.Application

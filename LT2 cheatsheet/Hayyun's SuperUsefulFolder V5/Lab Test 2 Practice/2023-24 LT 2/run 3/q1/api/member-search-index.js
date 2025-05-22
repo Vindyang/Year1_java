@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"Room","l":"getDevices()"},{"p":"<Unnamed>","c":"Device","l":"isAutoOn()"},{"p":"<Unnamed>","c":"Room","l":"isOccupied()"},{"p":"<Unnamed>","c":"Device","l":"turnOff()"},{"p":"<Unnamed>","c":"Device","l":"turnOn()"}];updateSearchResults();

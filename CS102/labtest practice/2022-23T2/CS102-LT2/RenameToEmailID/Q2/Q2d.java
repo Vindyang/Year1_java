@@ -8,7 +8,24 @@ import java.util.*;
 public class Q2d {
 
     public static Map<String, List<String>> getTheCheapestShops(List<Product> products) {
-        return null;
+        Map<String, List<String>> result = new TreeMap<>();
+
+        // for (Product p : products) {
+        //     Shop shop = p.getShop();
+        //     String shopName = shop.getName();
+        //     String productName = p.getName();
+        //     if (result.containsKey(productName)) {
+        //         List<String> shops = result.get(shopName);
+        //         shops.add(shopName);
+        //         result.put(productName, shops);
+        //     } else {
+        //         List<String> shops = new ArrayList<>();
+        //         shops.add(shopName);
+        //         result.put(productName, shops);
+        //     }
+        // }
+
+        return result;
     }
 
     public static void main(String[] args) {

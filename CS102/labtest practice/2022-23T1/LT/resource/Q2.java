@@ -8,7 +8,28 @@ import java.util.*;
 
 public class Q2 {
     public static List<Employee> getCommonAttendees(Meeting meeting1, Meeting meeting2) {
-        return null;
+        List<Employee> result = new ArrayList<>();
+
+        List<Employee> attendee1 = Arrays.asList(meeting1.getAttendees());
+        List<Employee> attendee2 = Arrays.asList(meeting2.getAttendees());
+
+        for (Employee attendee11 : attendee1) {
+                for (Employee attendee22 : attendee2) {
+                        if (attendee11.getName().equals(attendee22.getName())) {
+                                result.add(attendee11);
+                                break;
+                        }
+                }
+        }
+        // for (Employee emp : attendee1) {
+        //         System.out.println(emp.getName());
+        //         String emp1 = emp.getName();
+        //         for (int i = 0; i < attendee1.size(); i++) {
+        //                 if ( )
+        //         }
+        // }
+
+        return result;
     }
 
     public static void main(String[] args) {

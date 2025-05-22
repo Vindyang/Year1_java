@@ -8,7 +8,21 @@ import java.util.List;
 
 public class Q2c {
    public static List<Perishable> getExpiringPerishables(List<Product> products, int numDays) {
-      return null;
+      List<Perishable> result = new ArrayList<>();
+
+      SimpleDate today = new SimpleDate();
+      SimpleDate todayPlusNumDays = today.plusDays(numDays);
+
+      for (Product p : products) {
+         if (p instanceof Perishable perishable) {
+            SimpleDate expiryDate = perishable.getExpiryDate();
+
+            if (expiryDate.isAfter(today) && expiryDate.isBefore(todayPlusNumDays) || expiryDate.equals(todayPlusNumDays)) {
+               result.add(perishable);
+            }
+         }
+      }
+      return result;
    }
 
    public static void main(String[] args) {
