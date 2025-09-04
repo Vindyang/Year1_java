@@ -1,6 +1,0 @@
-Name,Title,Wins
-Amy Singh,pro,5
-# Players below has no title and no number of wins
-Ben Lee
-Cindy Watson,noob,6
-Dan Isham,pro,4

@@ -1,6 +1,0 @@
-Name,Title,Wins
-Elise Tan,noob,4
-Fred Tendulkar,pro,x
-Grace Osman,pro,8
-Isabel Wong,noob,3
-Harry Jones,noob,1

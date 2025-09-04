@@ -1,7 +1,0 @@
-Name,Title,Wins
-Elise Tan,noob,4
-Fred Tendulkar,pro,9
-Grace Osman,pro,8
-# This comment should be handled successfully
-Isabel Wong,noob,3
-Harry Jones,noob,1

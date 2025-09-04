@@ -1,6 +1,0 @@
-Name,Title,Wins
-Amy Singh,pro,5
-# The player below does not have a numeric number of wins
-Ben Lee,noob,abc
-Cindy Watson,noob,6
-Dan Isham,pro,4

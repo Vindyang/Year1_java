@@ -1,3 +1,0 @@
-Name,Height(foot),Weight(lbs),Powers,Weakness,Evolve to
-GPeekAhChoo,21.33,313,ElectricG,GroundG
-GSimplersaur,2.92,14,GrassG,FireG

@@ -1,1 +1,0 @@
-javac -d output -cp "src;jackson-lib/*;poi-lib/*;poi-lib/lib/*;poi-lib/ooxml-lib/*" src/q4/App.java

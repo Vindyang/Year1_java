@@ -1,4 +1,0 @@
-Name,Height(foot),Weight(lbs),Powers,Weakness,Evolve to
-PeekAhChoo,1.33,13,Electric,Ground,RadicalChoo
-Senorita,2.92,14,Grass,Fire/Ice/Poison
-Unix,28.83,463,Rock/Ground,Water/Grass

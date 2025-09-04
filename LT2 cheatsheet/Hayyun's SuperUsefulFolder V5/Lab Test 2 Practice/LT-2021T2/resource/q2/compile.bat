@@ -1,1 +1,0 @@
-javac -proc:none -d output -cp "src;references/log4j2/*;references/entity/*;references" src/q2/VendingMachineTest.java

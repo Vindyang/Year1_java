@@ -1,1 +1,0 @@
-javac -proc:none -d production -cp "source;libraries/prebuilt/*;libraries/log4j2/*;" source/labtest/VendingMachineTest.java

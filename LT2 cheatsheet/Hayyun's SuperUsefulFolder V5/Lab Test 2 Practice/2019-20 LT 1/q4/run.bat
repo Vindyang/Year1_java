@@ -1,1 +1,0 @@
-java -cp "output;src;jackson-lib/*;poi-lib/*;poi-lib/lib/*;poi-lib/ooxml-lib/*" q4.App

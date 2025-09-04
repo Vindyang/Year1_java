@@ -1,3 +1,0 @@
-Name,Height(foot),Weight(lbs),Powers,Weakness,Evolve to
-PeekAhChoo,1.33,13,Electric,Ground,RadicalChoo
-Simplersaur,2.92,14,Grass,Fire
