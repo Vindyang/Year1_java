@@ -115,6 +115,28 @@ public class DoublyLinkedList<E> {
     }
 
     public void group(){
-
+        // if the size of the list is less than 2, do nothing.
+        if (size < 2) return;
+        // Start from the first real node (after header)
+        Node<E> current = header.getNext();
+        // Traverse the list until we reach the trailer
+        while (current != trailer) {
+            // If the current node's element is null, move it to the front
+            if (current.getElement() == null) {
+                Node<E> nextNode = current.getNext();
+                // Remove current node from its position
+                current.getPrev().setNext(current.getNext());
+                current.getNext().setPrev(current.getPrev());
+                // Insert current node right after header
+                current.setPrev(header);
+                current.setNext(header.getNext());
+                header.getNext().setPrev(current);
+                header.setNext(current);
+                // Move to nextNode (not current.getNext(), since current was moved)
+                current = nextNode;
+            } else {
+                current = current.getNext();
+            }
+        }
     }
 }
